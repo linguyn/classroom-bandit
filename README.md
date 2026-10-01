@@ -1,5 +1,7 @@
 # Classroom Bandit
 
+<img width="800" height="468" alt="ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/f22da6f2-2c38-4f22-af86-eb02740b64d8" />
+
 A 2D Java game where you play as a student trying to talk in class without getting caught by the teacher.
 
 ---
