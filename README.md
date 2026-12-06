@@ -8,7 +8,7 @@ A 2D Java game where you play as a student trying to talk in class without getti
 
 ## Gameplay
 
-Hold down the mouse button to make your character talk and rack up points. The catch — the teacher randomly turns around to check on the class. If she catches you mid-conversation, it's game over. The longer you hold without getting caught, the higher your score. Bonus points kick in if you hold for 5 or more seconds straight.
+Hold down the mouse button to make your character talk and rack up points. Teacher randomly turns around to check on the class. If he catches you mid-conversation, it's game over. The longer you hold without getting caught, the higher your score. Bonus points kick in if you hold for 5 or more seconds straight.
 
 **Controls:** Hold mouse button → talking / earning points. Release → stop talking.
 
